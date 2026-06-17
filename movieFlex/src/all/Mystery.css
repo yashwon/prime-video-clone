@@ -1,0 +1,53 @@
+.slider-wrapper {
+    background-color: black;
+}
+
+.slick-slide {
+    padding: 0 10px;
+}
+
+.custom-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    user-select: none;
+}
+
+.slider-wrapper:hover .custom-arrow {
+    opacity: 1;
+}
+
+.custom-arrow.left {
+    left: 20px;
+}
+
+.custom-arrow.right {
+    right: 20px;
+}
+
+.div-mystery {
+    background-color: black;
+}
+
+.head {
+    color: white;
+    padding-left: 50px;
+    padding-top: 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 25px;
+}
+
+
+/* .head {
+    color: white;
+}
+
+.div {
+    background-color: black;
+} */

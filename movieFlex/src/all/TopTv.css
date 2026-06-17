@@ -1,0 +1,43 @@
+.slider-wrapper {
+    background-color: black;
+}
+
+.slick-slide {
+    padding: 0 10px;
+}
+
+.custom-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    user-select: none;
+}
+
+.slider-wrapper:hover .custom-arrow {
+    opacity: 1;
+}
+
+.custom-arrow.left {
+    left: 20px;
+}
+
+.custom-arrow.right {
+    right: 20px;
+}
+
+.div-horror {
+    background-color: black;
+}
+
+.head {
+    color: white;
+    padding-right: 70px;
+    padding-top: 50px;
+    padding-bottom: 7px;
+}

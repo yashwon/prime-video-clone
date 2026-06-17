@@ -1,0 +1,12 @@
+.results {
+  padding-top: 120px;
+  padding-left: 48px;
+  padding-right: 48px;
+
+  background-color: #141414;
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}

@@ -1,0 +1,81 @@
+/* ============================================
+   PRIME VIDEO GLOBAL THEME
+   ============================================ */
+:root {
+  --prime-bg: #0F171E;
+  --prime-bg2: #1A242F;
+  --prime-card: #1F2D39;
+  --prime-blue: #1399FF;
+  --prime-teal: #00A8E1;
+  --prime-text: #FFFFFF;
+  --prime-sub: #AAAAAA;
+  --prime-yellow: #F5C518;
+  --prime-border: #2A3F52;
+  --prime-hover: #243647;
+  --prime-red: #E4002B;
+  --prime-gradient: linear-gradient(135deg, #0F171E 0%, #1A242F 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: var(--prime-bg);
+  color: var(--prime-text);
+  font-family: 'Amazon Ember', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+body {
+  background-color: var(--prime-bg) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--prime-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--prime-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--prime-blue);
+}
+
+.loader-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--prime-bg);
+}
+
+.div-container {
+  background-color: var(--prime-bg);
+  min-height: 100vh;
+}
+
+/* Slick overrides — Prime Video style */
+.slick-dots li button:before {
+  color: var(--prime-blue) !important;
+  font-size: 8px !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: var(--prime-blue) !important;
+  opacity: 1 !important;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

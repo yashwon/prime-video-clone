@@ -1,0 +1,46 @@
+/* ============================================
+   PRIME VIDEO FOOTER CSS
+   ============================================ */
+
+.prime-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px 60px;
+  margin-top: 50px;
+  background-color: var(--prime-bg);
+  border-top: 1px solid var(--prime-border);
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--prime-text);
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: var(--prime-blue);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: var(--prime-teal);
+}
+
+.footer-copyright {
+  color: var(--prime-sub);
+  font-size: 13px;
+  text-align: center;
+}

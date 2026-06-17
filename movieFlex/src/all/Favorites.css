@@ -1,0 +1,75 @@
+/* ============================================
+   FAVORITES PAGE CSS
+   ============================================ */
+
+.fav-container {
+  min-height: 100vh;
+  background-color: var(--prime-bg);
+  padding: 100px 4% 50px;
+}
+
+.fav-header {
+  border-bottom: 1px solid var(--prime-border);
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+}
+
+.fav-title {
+  color: var(--prime-text);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.fav-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: var(--prime-card);
+  border-radius: 8px;
+}
+
+.fav-empty-title {
+  color: var(--prime-text);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.fav-empty-text {
+  color: var(--prime-sub);
+  font-size: 16px;
+  max-width: 400px;
+}
+
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.fav-grid-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fav-remove-btn {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 13px;
+  font-weight: 600;
+  width: 100%;
+}
+
+.fav-remove-btn:hover {
+  background-color: rgba(228, 0, 43, 0.8);
+  border-color: rgba(228, 0, 43, 1);
+}

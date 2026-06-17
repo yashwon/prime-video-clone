@@ -1,0 +1,169 @@
+/* ============================================
+   NAVBAR — Prime Video Style
+   ============================================ */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 2000;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background: linear-gradient(to bottom, rgba(15, 23, 30, 0.8) 0%, rgba(15, 23, 30, 0) 100%);
+    font-family: 'Amazon Ember', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.navbar-scrolled {
+    background-color: #0f171e;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Left Side */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar-logo {
+    text-decoration: none;
+    display: flex;
+    align-items: baseline;
+}
+
+.navbar-logo .prime {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.navbar-logo .video {
+    color: #00A8E1;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 2px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+    padding: 8px 0;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link.active {
+    color: #ffffff;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 2px;
+}
+
+/* Right Side */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navbar-search {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0);
+    border-radius: 4px;
+    padding: 6px;
+    transition: all 0.3s ease;
+}
+
+.navbar-search.active {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navbar-search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 180px;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.search-icon, .nav-icon {
+    color: #ffffff;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.search-icon:hover, .nav-icon:hover {
+    opacity: 1;
+}
+
+.profile-img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.profile-img:hover {
+    border-color: #ffffff;
+}
+
+.join-prime-btn {
+    background-color: #00A8E1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.join-prime-btn:hover {
+    background-color: #008fbe;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .navbar-links {
+        display: none;
+    }
+    
+    .navbar-left {
+        gap: 15px;
+    }
+}

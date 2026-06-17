@@ -1,0 +1,23 @@
+/* .div-container {
+  background-color: white;
+  height:100vh
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  color: white;
+} */
+.loader-wrapper {
+  position: fixed;
+  inset: 0;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}

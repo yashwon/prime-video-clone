@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*/ .slider-wrapper {
+  background-color: black;
+}
+
+.slider-wrapper {
+  position: relative;
+}
+
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  user-select: none;
+}
+
+.slider-wrapper:hover .custom-arrow {
+  opacity: 1;
+  /* show only on hover */
+}
+
+.custom-arrow.left {
+  left: 20px;
+}
+
+.custom-arrow.right {
+  right: 20px;
+}
+
+.hero-slider,
+.slick-slider,
+.slick-list,
+.slick-track {
+  position: relative;
+}
+
+.slick-dots {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  display: flex !important;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.slick-dots li {
+  margin: 0;
+}
+
+.slick-dots li button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  cursor: pointer;
+  font-size: 0;
+  transition: all 0.3s ease;
+}
+
+.slick-dots li.slick-active button {
+  background: #ffffff;
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.slick-dots li button:before {
+  display: none;
+}
